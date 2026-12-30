@@ -24,7 +24,11 @@ The median month had 265,500 passengers. The mean was 280,299 and the sample sta
 [Annual volume](chart1.png) · [Growth](chart2.png) · [Month averages](chart3.png) · [Seasonal range](chart4.png) · [1949 versus 1960](chart5.png)
 
 ## Power BI dashboard
-[Open the interactive report](https://app.powerbi.com/groups/e10186fa-7d9c-46d4-b32b-37486b4030b8/reports/a06db1ad-e08d-4a4c-aa44-a57aa6624681/8d88f005b7b018161dd6?experience=power-bi) with workspace access. Use Year and Quarter to filter three KPI cards, a line chart, donut, clustered columns and annual table. Select 1960 to compare 5,714,000 passengers with 5,140,000 in 1959. Add Q3 to see 1,736,000 passengers and a gain of 166,000. Reset both filters for the full history.
+[Open the interactive report](https://app.powerbi.com/groups/e10186fa-7d9c-46d4-b32b-37486b4030b8/reports/a06db1ad-e08d-4a4c-aa44-a57aa6624681/8d88f005b7b018161dd6?experience=power-bi) with workspace access.
+
+If the link does not open, use Airline_Demand.pbix in the GitHub repository.
+
+Use Year and Quarter to filter three KPI cards, a line chart, donut, clustered columns and annual table. Select 1960 to compare 5,714,000 passengers with 5,140,000 in 1959. Add Q3 to see 1,736,000 passengers and a gain of 166,000. Reset both filters for the full history.
 
 ![Power BI report](dashboard.jpg)
 
