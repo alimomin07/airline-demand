@@ -38,3 +38,15 @@ The median month had 265,500 passengers. The mean was 280,299 and the sample sta
 
 ## Recommendations and conclusion
 Review summer bookings before adding aircraft or crew. Compare load factors and revenue per flight to verify that extra capacity pays for itself. Test November maintenance on low-demand routes and monitor displaced bookings. Monthly planning captures the widening seasonal gap. Current route data is essential before acting on this historical case study.
+
+## Reproduce the dashboard checks
+Run python3 verify.py to check the 144 months and total traffic.
+Open Airline_Demand.pbix and compare the table with these totals.
+
+| Year | Quarter | Passengers | Net change |
+|---|---|---:|---:|
+| All | All | 40,363,000 | 4,194,000 |
+| 1960 | All | 5,714,000 | 574,000 |
+| 1960 | Q3 | 1,736,000 | 166,000 |
+
+Net change excludes 1949 because there is no 1948 baseline.
