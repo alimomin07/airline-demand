@@ -1,0 +1,30 @@
+AIRPASSENGERS  /  PYTHON ANALYSIS
+Rows 144    Missing 0    Duplicate rows 0    Unique months 144
+
+   rownames         time  value
+0         1  1949.000000    112
+1         2  1949.083333    118
+2         3  1949.166667    132
+3         4  1949.250000    129
+4         5  1949.333333    121 
+Missing values and duplicates
+rownames      int64
+time        float64
+value         int64
+dtype: object rownames    0
+time        0
+value       0
+dtype: int64 0
+count       144.000000
+mean     280298.611111
+std      119966.316943
+min      104000.000000
+25%      180000.000000
+50%      265500.000000
+75%      360500.000000
+max      622000.000000
+Name: Passengers, dtype: float64 40363000 0.9239254112768995
+0.9905273692085442 Empty DataFrame
+Columns: [Date, Passengers, Year, MonthNo, Month, PriorYear, ChangePct, MonthLabel, Quarter, Period]
+Index: []
+0.1279283522401482
